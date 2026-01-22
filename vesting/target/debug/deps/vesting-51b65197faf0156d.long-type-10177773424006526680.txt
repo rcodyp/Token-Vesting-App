@@ -1,0 +1,1 @@
+anchor_lang::prelude::InterfaceAccount<'info, anchor_spl::token::TokenAccount>

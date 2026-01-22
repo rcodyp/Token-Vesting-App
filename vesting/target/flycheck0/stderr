@@ -1,0 +1,90 @@
+   1.530446010s  INFO prepare_target{force=false package_id=vesting v0.1.0 (/mnt/d/solana_dev/2026/Token-Vesting/Token-vesting/vesting/programs/vesting) target="vesting"}: cargo::core::compiler::fingerprint: fingerprint error for vesting v0.1.0 (/mnt/d/solana_dev/2026/Token-Vesting/Token-vesting/vesting/programs/vesting)/Check { test: false }/TargetInner { ..: lib_target("vesting", ["cdylib", "lib"], "/mnt/d/solana_dev/2026/Token-Vesting/Token-vesting/vesting/programs/vesting/src/lib.rs", Edition2021) }
+   1.530494495s  INFO prepare_target{force=false package_id=vesting v0.1.0 (/mnt/d/solana_dev/2026/Token-Vesting/Token-vesting/vesting/programs/vesting) target="vesting"}: cargo::core::compiler::fingerprint:     err: failed to read `/mnt/d/solana_dev/2026/Token-Vesting/Token-vesting/vesting/target/debug/.fingerprint/vesting-e4a46a299c0ecc9a/lib-vesting`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: <cargo::cli::Exec>::exec
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/29483883eed69d5fb4db01964cdf2af4d86e9cb2/library/core/src/ops/function.rs:284:21
+  15: std::panicking::catch_unwind::do_call
+             at /rustc/29483883eed69d5fb4db01964cdf2af4d86e9cb2/library/std/src/panicking.rs:589:40
+  16: std::panicking::catch_unwind
+             at /rustc/29483883eed69d5fb4db01964cdf2af4d86e9cb2/library/std/src/panicking.rs:552:19
+  17: std::panic::catch_unwind
+             at /rustc/29483883eed69d5fb4db01964cdf2af4d86e9cb2/library/std/src/panic.rs:359:14
+  18: std::rt::lang_start_internal::{{closure}}
+             at /rustc/29483883eed69d5fb4db01964cdf2af4d86e9cb2/library/std/src/rt.rs:175:24
+  19: std::panicking::catch_unwind::do_call
+             at /rustc/29483883eed69d5fb4db01964cdf2af4d86e9cb2/library/std/src/panicking.rs:589:40
+  20: std::panicking::catch_unwind
+             at /rustc/29483883eed69d5fb4db01964cdf2af4d86e9cb2/library/std/src/panicking.rs:552:19
+  21: std::panic::catch_unwind
+             at /rustc/29483883eed69d5fb4db01964cdf2af4d86e9cb2/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal
+             at /rustc/29483883eed69d5fb4db01964cdf2af4d86e9cb2/library/std/src/rt.rs:171:5
+  23: main
+  24: <unknown>
+  25: __libc_start_main
+  26: <unknown>
+   2.474979270s  INFO prepare_target{force=false package_id=vesting v0.1.0 (/mnt/d/solana_dev/2026/Token-Vesting/Token-vesting/vesting/programs/vesting) target="vesting"}: cargo::core::compiler::fingerprint: fingerprint error for vesting v0.1.0 (/mnt/d/solana_dev/2026/Token-Vesting/Token-vesting/vesting/programs/vesting)/Check { test: true }/TargetInner { ..: lib_target("vesting", ["cdylib", "lib"], "/mnt/d/solana_dev/2026/Token-Vesting/Token-vesting/vesting/programs/vesting/src/lib.rs", Edition2021) }
+   2.475026746s  INFO prepare_target{force=false package_id=vesting v0.1.0 (/mnt/d/solana_dev/2026/Token-Vesting/Token-vesting/vesting/programs/vesting) target="vesting"}: cargo::core::compiler::fingerprint:     err: failed to read `/mnt/d/solana_dev/2026/Token-Vesting/Token-vesting/vesting/target/debug/.fingerprint/vesting-5055f7fdc6a98a07/test-lib-vesting`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: <cargo::cli::Exec>::exec
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/29483883eed69d5fb4db01964cdf2af4d86e9cb2/library/core/src/ops/function.rs:284:21
+  15: std::panicking::catch_unwind::do_call
+             at /rustc/29483883eed69d5fb4db01964cdf2af4d86e9cb2/library/std/src/panicking.rs:589:40
+  16: std::panicking::catch_unwind
+             at /rustc/29483883eed69d5fb4db01964cdf2af4d86e9cb2/library/std/src/panicking.rs:552:19
+  17: std::panic::catch_unwind
+             at /rustc/29483883eed69d5fb4db01964cdf2af4d86e9cb2/library/std/src/panic.rs:359:14
+  18: std::rt::lang_start_internal::{{closure}}
+             at /rustc/29483883eed69d5fb4db01964cdf2af4d86e9cb2/library/std/src/rt.rs:175:24
+  19: std::panicking::catch_unwind::do_call
+             at /rustc/29483883eed69d5fb4db01964cdf2af4d86e9cb2/library/std/src/panicking.rs:589:40
+  20: std::panicking::catch_unwind
+             at /rustc/29483883eed69d5fb4db01964cdf2af4d86e9cb2/library/std/src/panicking.rs:552:19
+  21: std::panic::catch_unwind
+             at /rustc/29483883eed69d5fb4db01964cdf2af4d86e9cb2/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal
+             at /rustc/29483883eed69d5fb4db01964cdf2af4d86e9cb2/library/std/src/rt.rs:171:5
+  23: main
+  24: <unknown>
+  25: __libc_start_main
+  26: <unknown>
+    Checking vesting v0.1.0 (/mnt/d/solana_dev/2026/Token-Vesting/Token-vesting/vesting/programs/vesting)
+error: could not compile `vesting` (lib test) due to 10 previous errors
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `vesting` (lib) due to 10 previous errors
